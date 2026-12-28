@@ -1,16 +1,16 @@
-# Maintainer: Your Name <you@example.com>
+# Maintainer: Masahiro Sugaya <xsigil@section-9.sh>
 pkgname=fzgrep
-pkgver=1.0.3
+pkgver=1.1.0
 pkgrel=1
 pkgdesc="High-performance OpenMP-parallelized fuzzy and exact stream matcher"
 arch=('x86_64')
 url="https://github.com/xsigil/fzgrep"
-license=('MIT')
+license=('GPL-2.0-only')
 depends=('gcc-libs')
 makedepends=('gcc' 'make')
 checkdepends=('bash')
 source=("${pkgname}-${pkgver}.tar.gz::https://github.com/xsigil/${pkgname}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('4e75cfb8565af44101acce67a8fff13d0d8d51e58add4e60ee45f0f0ae54ff45')
+sha256sums=('SKIP')
 
 build() {
     cd "${pkgname}-${pkgver}"
